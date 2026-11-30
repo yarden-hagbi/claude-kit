@@ -22,13 +22,29 @@
 
 ## Practices
 
-- Use a maintained library before writing your own. Hand-rolled code for a solved problem (dates, forms, tables, URL state, toasts) is code you have to own.
+- **Use a maintained library before writing your own.** Before writing a component, hook or util for a solved problem (dates, forms, tables, URL state, toasts, drag and drop), look for a library and use it. Hand-rolled code for a solved problem is code you have to own.
 - Choose the design library before the first screen and stay inside it. Add components with the shadcn CLI; don't mix in a second component library.
 - Forms validate with the same zod schema the API uses, imported from the shared contracts package.
 - One global error handler on the Query client turns every error's `code` into text with ``t(`errors.${code}`)`` and shows it in a toast. Never show `message` to users.
 - Web and API share one origin. The client calls a relative path and Vite's dev proxy forwards it locally, so there is no API URL env var and no CORS.
 - Self-host fonts with `@fontsource-variable/*`, set as the default in `@theme`.
-- Folders by feature: `src/features/<feature>/` holds its components, hooks and API calls, named like the backend module. `src/components/ui` is shadcn's, `src/lib` holds the client, i18n and utils, `src/routes` holds routes.
+- Folders by feature. A feature is named like its backend module; code moves to a shared folder only once a second feature needs it.
+
+```
+src/
+  routes/                  # TanStack Router files; thin, they compose features
+  features/<feature>/
+    components/
+    hooks/                 # queries, mutations, feature logic
+    schemas.ts             # only what isn't in the shared contracts
+  components/
+    ui/                    # shadcn, added by the CLI
+    <shared>.tsx           # app-wide components used by 2+ features
+  hooks/                   # app-wide hooks
+  lib/                     # oRPC client, query client, i18n setup, utils
+  locales/<lang>/          # common.json, errors.json, <feature>.json
+```
+
 - If the app will be used on a phone, build that surface mobile-first from the start.
 - Offline/PWA is decided before the data layer is built, not added later: it changes the data layer (persisted Query cache, a queue of writes).
 
