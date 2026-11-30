@@ -13,6 +13,12 @@ Any choice you would otherwise make alone or ask about: a library, a framework, 
 
 It does not override what is already there. In a project whose stack is already set, or whose own instructions say otherwise, match the project. If it is unclear which applies, ask.
 
+## Principles
+
+These hold in every area, whatever file you read.
+
+- **Use a maintained library before writing your own.** Before writing code for a solved problem, whether a component, a util, a middleware, a script, a CI step or a client for an API, look for a maintained library or tool and use it. Hand-rolled code for a solved problem is code you have to own.
+
 ## How to use it
 
 1. Read the file for the area you are working on, not all of them.
