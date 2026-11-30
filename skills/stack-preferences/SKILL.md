@@ -5,7 +5,7 @@ description: How the user likes to build software and what they usually use - ba
 
 # Stack preferences
 
-How the user likes to build software and what they usually use, decided in advance, so a new project starts without explaining it again. Each area file holds the choices for that area, why each one was made, and when to deviate from it.
+How the user likes to build software and what they usually use, decided in advance, so a new project starts without explaining it again. Each area file holds the choices for that area, why each one was made, and, where there is a real trigger, when to deviate from it.
 
 ## When it applies
 
@@ -39,5 +39,5 @@ It does not override what is already there. In a project whose stack is already 
 
 This skill lives in the user's claude-kit repo and is installed as a plugin, so the installed copy is overwritten on update. Change it in the repo, through a PR.
 
-- A new preference goes in its area's file: the choice, one line on why it beat the alternative, and when to deviate from it. A choice with no stated trigger for reconsidering it is one nobody can safely question later.
+- A new preference goes in its area's file: the choice and one line on why it beat the alternative. Add a *deviate when* only when there is a real trigger for reconsidering it.
 - A new area gets its own file under `references/` and a row in the table above.
