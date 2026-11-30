@@ -22,7 +22,6 @@
 
 ## Practices
 
-- **Use a maintained library before writing your own.** Before writing a component, hook or util for a solved problem (dates, forms, tables, URL state, toasts, drag and drop), look for a library and use it. Hand-rolled code for a solved problem is code you have to own.
 - Choose the design library before the first screen and stay inside it. Add components with the shadcn CLI; don't mix in a second component library.
 - Forms validate with the same zod schema the API uses, imported from the shared contracts package.
 - One global error handler on the Query client turns every error's `code` into text with ``t(`errors.${code}`)`` and shows it in a toast. Never show `message` to users.
