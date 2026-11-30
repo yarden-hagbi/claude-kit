@@ -25,7 +25,7 @@ It does not override what is already there. In a project whose stack is already 
 
 | File | Covers |
 |---|---|
-| [backend.md](references/backend.md) | Server framework, databases, validation, config, auth, API layer and shape |
+| [backend.md](references/backend.md) | Language, server framework, databases, cache, jobs and queues, validation, config, auth, API layer and shape |
 | [frontend.md](references/frontend.md) | Web framework, routing, data fetching, state, forms, tables, styling, i18n and RTL |
 | [monorepo-and-tooling.md](references/monorepo-and-tooling.md) | Repo layout, package manager, shared packages, TypeScript config, lint and format, local dev |
 | [deployment-and-ci.md](references/deployment-and-ci.md) | Hosting, infrastructure as code, CI/CD |
