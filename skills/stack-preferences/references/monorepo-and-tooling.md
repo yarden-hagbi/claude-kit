@@ -27,8 +27,8 @@ docker-compose.yml
 ```
 
 - Internal dependencies use `workspace:*`.
-- No `packages/config`: a root file does the job. No `packages/db` while only the API touches the database; the schema lives in `apps/api`.
-  *Deviate when* a second app (a worker, scripts) touches the database: move the schema to `packages/db`.
+- No `packages/config`: a root file does the job. No `packages/db`: only the API touches the database, so the schema lives in `apps/api`.
+  *Deviate when* a second app (a worker, a script) touches the database: move the schema to `packages/db`.
 - Declare each task's `env` in `turbo.json`. Otherwise the cache returns a build made with different env vars.
 - Lint runs once from the root, not as a turbo task per package.
 - Pin the runtime in the project: `.node-version`, plus `engines.node` and `packageManager` in the root `package.json`, so every machine and CI run the same versions.
