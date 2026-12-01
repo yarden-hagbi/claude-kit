@@ -27,7 +27,8 @@ docker-compose.yml
 ```
 
 - Internal dependencies use `workspace:*`.
-- No `packages/config`: a root file does the job. No `packages/db`: only the API touches the database, so the schema lives in `apps/api`.
+- No `packages/config`: a root file does the job. No `packages/db` while only the API touches the database; the schema lives in `apps/api`.
+  *Deviate when* a second app (a worker, scripts) touches the database: move the schema to `packages/db`.
 - Declare each task's `env` in `turbo.json`. Otherwise the cache returns a build made with different env vars.
 - Lint runs once from the root, not as a turbo task per package.
 - Pin the runtime in the project: `.node-version`, plus `engines.node` and `packageManager` in the root `package.json`, so every machine and CI run the same versions.
@@ -44,15 +45,7 @@ packages/contracts/src/
   <resource>.ts        # schemas and route contracts, one file per resource
 ```
 
-- Write a closed enum as an `as const` tuple first and derive the rest from it. `pgEnum()` needs a tuple, and zod's `.options` is a plain array, so the other direction doesn't compile.
-
-```ts
-export const taskPriorities = ['low', 'medium', 'high'] as const;
-export const taskPrioritySchema = z.enum(taskPriorities);
-export type TaskPriority = z.infer<typeof taskPrioritySchema>;
-// in the API: pgEnum('task_priority', taskPriorities)
-```
-
+- A closed enum is an `as const` tuple; zod and `pgEnum` both read from it.
 - Contracts hold API shapes, not database rows. The frontend never sees a column name.
 - Compile it with `tsc` to `dist` (ESM, with `.d.ts`), and don't ship raw `.ts`. Vite handles source packages; Nest and its deploy break on them, and only at deploy time. `tsc --watch` in dev; turbo's `dependsOn: ["^build"]` builds it first.
 
