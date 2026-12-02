@@ -19,7 +19,7 @@
 .github/workflows/railway-config.yml  # applies railway.ts: plan on PR, apply on merge
 ```
 
-- CI runs on every PR and on push to `main` (Wait for CI needs the push trigger): install with the pnpm cache, Biome once from the root, then typecheck and build through turbo, only for packages the PR changed (`--affected`) on PRs. What tests run is decided in `testing.md`.
+- CI runs on every PR and on push to `main` (Wait for CI needs the push trigger): install with the pnpm cache, Biome once from the root, then typecheck and build through turbo. What tests run is decided in `testing.md`.
 - Infrastructure changes go through a PR like code, with the official `railwayapp/config` action. Omitting a resource from `railway.ts` deletes it, so read the destroy lines in the plan.
 - Secrets never go in git. In `railway.ts` an existing secret stays `preserve()`; credentials are reference variables (`${{Postgres.DATABASE_URL}}`), so a rotation doesn't break a service. The only GitHub secret is `RAILWAY_TOKEN`, for the IaC workflow.
 - Migrations run as the API's pre-deploy command. A failed migration fails the deploy, and the old version keeps serving.
