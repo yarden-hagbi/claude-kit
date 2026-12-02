@@ -1,6 +1,6 @@
 ---
 name: eli10
-description: Explain a topic, link, file or piece of code as a visual page for a smart 10-year-old - plain words, real examples, and how it actually works. Use only when the user's message contains "/hagbi:eli10", "/eli10" or the word "eli10" anywhere in it, even after other text or on its own line. The topic is the rest of that message, or the conversation if the message has none. Do not use it for other requests to explain or simplify something.
+description: Explain a topic, link, file or piece of code as a visual page for a smart 10-year-old - plain words, real examples, and how it actually works. Use when the user asks for eli10 anywhere in their message, for example /hagbi:eli10 after a question. The topic is the rest of that message, or the conversation.
 argument-hint: "[topic, link, file or code]"
 ---
 
