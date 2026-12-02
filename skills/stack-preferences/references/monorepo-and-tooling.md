@@ -24,6 +24,7 @@ turbo.json
 pnpm-workspace.yaml
 docker-compose.yml
 .node-version
+.railway/railway.ts    # Railway project, see deployment-and-ci.md
 ```
 
 - Internal dependencies use `workspace:*`.
