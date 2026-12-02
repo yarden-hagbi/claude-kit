@@ -1,8 +1,7 @@
 ---
 name: eli10
-description: Explain a topic, link, file or piece of code as a visual page for a smart 10-year-old - plain words, real examples, and how it actually works. Use when the user runs /hagbi:eli10.
+description: Explain a topic, link, file or piece of code as a visual page for a smart 10-year-old - plain words, real examples, and how it actually works. Use only when the user's message contains "/hagbi:eli10", "/eli10" or the word "eli10" anywhere in it, even after other text or on its own line. The topic is the rest of that message, or the conversation if the message has none. Do not use it for other requests to explain or simplify something.
 argument-hint: "[topic, link, file or code]"
-disable-model-invocation: true
 ---
 
 # eli10
@@ -16,7 +15,7 @@ Topic: $ARGUMENTS
 - If a topic is given, explain it.
 - If it names a file, a folder or code, read it first, then explain what it does and how it works, with examples taken from the code itself.
 - If it is a link, read the page first, then explain what it describes, using its own examples and numbers. Paraphrase instead of copying its text.
-- If no topic is given, explain what this conversation was just about. If there is nothing to go on, ask what to explain and stop.
+- If no topic is given here, take it from the rest of the user's message that asked for eli10. If that has none either, explain what this conversation was just about. If there is nothing to go on, ask what to explain and stop.
 
 ## How to explain
 
