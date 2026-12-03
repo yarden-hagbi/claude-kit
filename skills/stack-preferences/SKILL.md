@@ -35,7 +35,7 @@ These hold in every area, whatever file you read.
 | [frontend.md](references/frontend.md) | Web framework, routing, data fetching, state, forms, tables, styling, i18n and RTL |
 | [monorepo-and-tooling.md](references/monorepo-and-tooling.md) | Repo layout, package manager, shared packages, TypeScript config, lint and format, local dev |
 | [deployment-and-ci.md](references/deployment-and-ci.md) | Hosting, infrastructure as code, CI/CD |
-| [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing |
+| [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing, metrics and alerts, database backups, product analytics |
 | [testing.md](references/testing.md) | Test tools, what gets tested and how |
 | [ai-engineering.md](references/ai-engineering.md) | Models, SDKs, agent loops, prompts, evals |
 | [mobile.md](references/mobile.md) | Native and mobile apps |
@@ -46,4 +46,5 @@ These hold in every area, whatever file you read.
 This skill lives in the user's claude-kit repo and is installed as a plugin, so the installed copy is overwritten on update. Change it in the repo, through a PR.
 
 - A new preference goes in its area's file: the choice and one line on why it beat the alternative. Add a *deviate when* only when there is a real trigger for reconsidering it.
+- Say what to use and why, not how to set it up. The how changes, so it comes from the tool's current docs.
 - A new area gets its own file under `references/` and a row in the table above.
