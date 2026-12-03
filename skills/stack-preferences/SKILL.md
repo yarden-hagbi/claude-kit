@@ -35,7 +35,7 @@ These hold in every area, whatever file you read.
 | [frontend.md](references/frontend.md) | Web framework, routing, data fetching, state, forms, tables, styling, i18n and RTL |
 | [monorepo-and-tooling.md](references/monorepo-and-tooling.md) | Repo layout, package manager, shared packages, TypeScript config, lint and format, local dev |
 | [deployment-and-ci.md](references/deployment-and-ci.md) | Hosting, infrastructure as code, CI/CD |
-| [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing |
+| [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing, metrics and alerts, product analytics |
 | [testing.md](references/testing.md) | Test tools, what gets tested and how |
 | [ai-engineering.md](references/ai-engineering.md) | Models, SDKs, agent loops, prompts, evals |
 | [mobile.md](references/mobile.md) | Native and mobile apps |
