@@ -1,6 +1,6 @@
 # Observability
 
-Logging and redaction ship with the first commit. Everything else is added when its trigger comes. Health checks are in `deployment-and-ci.md` and the env schema is in `backend.md`.
+Logging and redaction ship with the first commit. Everything else is added when its trigger comes.
 
 ## Preferences
 
