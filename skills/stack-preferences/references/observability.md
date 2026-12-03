@@ -14,6 +14,8 @@ Logging and redaction ship with the first commit. Everything else is added when 
 - **Tracing:** OpenTelemetry, into Railway. Built in, with no other provider.
   *Add it* when a slow request can't be explained from the logs. *Move to Better Stack* when traces must be kept longer than Railway keeps them.
 - **Metrics and alerts:** Railway. No separate metrics tool.
+- **Database backups:** Railway's scheduled backups.
+  *Add them* when the first user who isn't you starts using the app.
 - **Product analytics:** PostHog. Events, funnels and session replay in one tool.
   *Add it* with the first real users.
 
