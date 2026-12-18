@@ -17,6 +17,7 @@
 - **Auth:** better-auth.
 - **API layer:** oRPC, with the contract in a shared package. The frontend never writes a URL.
   *External consumer* → export OpenAPI from the same contract.
+- **LLM calls and agents:** the Anthropic SDK with its tool runner, not Vercel's AI SDK. The tool runner already handles the loop, the tools are our own code with zod schemas, and with no layer in between, new Claude features are there as they ship.
 
 ## Practices
 

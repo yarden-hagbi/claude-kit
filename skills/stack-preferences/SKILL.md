@@ -1,6 +1,6 @@
 ---
 name: stack-preferences
-description: How the user likes to build software and what they usually use - backend, database, frontend, monorepo and tooling, deployment and CI/CD, observability, testing, AI engineering, mobile, ways of working and git - with the best practices that go with each choice. Use when starting or scaffolding a project, creating its repo, picking a library, framework, provider or tool, adding a new capability or surface to a project, setting up deployment or CI, or whenever a "what should we use for this?" decision comes up.
+description: How the user likes to build software and what they usually use - backend, database, LLM calls and agents, frontend, monorepo and tooling, deployment and CI/CD, observability, testing, mobile, ways of working and git - with the best practices that go with each choice. Use when starting or scaffolding a project, creating its repo, picking a library, framework, provider or tool, adding a new capability or surface to a project, setting up deployment or CI, or whenever a "what should we use for this?" decision comes up.
 ---
 
 # Stack preferences
@@ -31,13 +31,12 @@ These hold in every area, whatever file you read.
 
 | File | Covers |
 |---|---|
-| [backend.md](references/backend.md) | Language, server framework, databases, cache, jobs and queues, validation, config, auth, API layer and shape |
+| [backend.md](references/backend.md) | Language, server framework, databases, cache, jobs and queues, validation, config, auth, API layer and shape, LLM calls and agents |
 | [frontend.md](references/frontend.md) | Web framework, routing, data fetching, state, forms, tables, styling, i18n and RTL |
 | [monorepo-and-tooling.md](references/monorepo-and-tooling.md) | Repo layout, package manager, shared packages, TypeScript config, lint and format, local dev |
 | [deployment-and-ci.md](references/deployment-and-ci.md) | Hosting, infrastructure as code, CI/CD |
 | [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing, metrics and alerts, database backups, product analytics |
 | [testing.md](references/testing.md) | Test tools, what gets tested and how |
-| [ai-engineering.md](references/ai-engineering.md) | Models, SDKs, agent loops, prompts, evals |
 | [mobile.md](references/mobile.md) | Native and mobile apps |
 | [ways-of-working-and-git.md](references/ways-of-working-and-git.md) | Git workflow, PRs, repo settings |
 
