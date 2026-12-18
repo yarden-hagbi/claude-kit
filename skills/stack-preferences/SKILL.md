@@ -38,7 +38,7 @@ These hold in every area, whatever file you read.
 | [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing, metrics and alerts, database backups, product analytics |
 | [testing.md](references/testing.md) | Test tools, what gets tested and how |
 | [mobile.md](references/mobile.md) | When to go native, framework, navigation, styling, components, data and auth |
-| [ways-of-working-and-git.md](references/ways-of-working-and-git.md) | Git workflow, PRs, repo settings |
+| [ways-of-working-and-git.md](references/ways-of-working-and-git.md) | Git workflow, PRs, approvals, new repo settings, where the roadmap and decisions live |
 
 ## Adding an area or a preference
 
