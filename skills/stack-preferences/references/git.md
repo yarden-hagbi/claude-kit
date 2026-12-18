@@ -1,4 +1,4 @@
-# Ways of working and git
+# Git
 
 ## Preferences
 
@@ -8,7 +8,6 @@
 - **Branch and PR names:** when the work has a ticket or a task number, both start with it, so the work can be traced back to its task.
 - **PR size:** one thing that can be reviewed and reverted on its own. Work that needs more is split before building, not after.
 - **Commit messages:** no fixed format and no `feat:` or `fix:` prefixes. A clear imperative subject, and a body when the change doesn't explain itself.
-- **Roadmap and decisions:** in Notion, a page per project. Planning stays out of the repo, so it can change without a PR and stays private if the repo is public. The README links to the roadmap and the other essential documents, so whoever opens the repo can find them.
 
 ## A new GitHub repo
 
