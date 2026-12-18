@@ -43,7 +43,7 @@ These hold in every area, whatever file you read.
 
 ## Adding an area or a preference
 
-This skill lives in the user's claude-kit repo and is installed as a plugin, so the installed copy is overwritten on update. Change it in the repo, through a PR.
+This skill lives in the user's hagbi-claude-plugin repo and is installed as a plugin, so the installed copy is overwritten on update. Change it in the repo, through a PR.
 
 - A new preference goes in its area's file: the choice and one line on why it beat the alternative. Add a *deviate when* only when there is a real trigger for reconsidering it.
 - Say what to use and why, not how to set it up. The how changes, so it comes from the tool's current docs.
