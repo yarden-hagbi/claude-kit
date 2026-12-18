@@ -37,7 +37,7 @@ These hold in every area, whatever file you read.
 | [deployment-and-ci.md](references/deployment-and-ci.md) | Hosting, infrastructure as code, CI/CD |
 | [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing, metrics and alerts, database backups, product analytics |
 | [testing.md](references/testing.md) | Test tools, what gets tested and how |
-| [mobile.md](references/mobile.md) | Native and mobile apps |
+| [mobile.md](references/mobile.md) | When to go native, framework, navigation, styling, components, data and auth |
 | [ways-of-working-and-git.md](references/ways-of-working-and-git.md) | Git workflow, PRs, repo settings |
 
 ## Adding an area or a preference
