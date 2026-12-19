@@ -1,6 +1,6 @@
 ---
 name: stack-preferences
-description: How the user likes to build software and what they usually use - backend, database, LLM calls and agents, frontend, monorepo and tooling, deployment and CI/CD, observability, testing, mobile, ways of working and git - with the best practices that go with each choice. Use when starting or scaffolding a project, creating its repo, picking a library, framework, provider or tool, adding a new capability or surface to a project, setting up deployment or CI, or whenever a "what should we use for this?" decision comes up.
+description: How the user likes to build software and what they usually use - backend, database, LLM calls and agents, frontend, monorepo and tooling, deployment and CI/CD, observability, testing, mobile, git, project management - with the best practices that go with each choice. Use when starting or scaffolding a project, creating its repo, picking a library, framework, provider or tool, adding a new capability or surface to a project, setting up deployment or CI, or whenever a "what should we use for this?" decision comes up.
 ---
 
 # Stack preferences
@@ -38,7 +38,8 @@ These hold in every area, whatever file you read.
 | [observability.md](references/observability.md) | Logging, error tracking, uptime, tracing, metrics and alerts, database backups, product analytics |
 | [testing.md](references/testing.md) | Test tools, what gets tested and how |
 | [mobile.md](references/mobile.md) | When to go native, framework, navigation, styling, components, data and auth |
-| [ways-of-working-and-git.md](references/ways-of-working-and-git.md) | Git workflow, PRs, repo settings |
+| [git.md](references/git.md) | Branches, PRs, merging, approvals, commit messages, new GitHub repo settings |
+| [project-management.md](references/project-management.md) | Where the roadmap and decisions live, what the README links to |
 
 ## Adding an area or a preference
 
