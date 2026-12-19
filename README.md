@@ -1,11 +1,11 @@
-# claude-kit
+# hagbi-claude-plugin
 
 My personal Claude Code skills and mods.
 
 ## Install
 
 ```bash
-claude plugin marketplace add yarden-hagbi/claude-kit
+claude plugin marketplace add yarden-hagbi/hagbi-claude-plugin
 claude plugin install hagbi@hagbi
 ```
 
